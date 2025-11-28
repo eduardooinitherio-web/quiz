@@ -1,0 +1,210 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(180deg, #0d0d0d, #1c1c1c);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 40px;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 800px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.brand {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #e50914;
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.card {
+  background: #111;
+  border: 2px solid #e50914;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 25px rgba(229, 9, 20, 0.4);
+  text-align: center;
+}
+
+.label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 80%;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: #e50914;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #ff1f25;
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid #e50914;
+  color: #e50914;
+}
+
+.btn.ghost:hover {
+  background: #e50914;
+  color: white;
+}
+
+.answers {
+  display: grid;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.answer {
+  background: #222;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.answer:hover {
+  background: #333;
+  border-color: #e50914;
+}
+
+.answer.selected {
+  border-color: #e50914;
+  background: #2a0000;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: #aaa;
+}
+
+.chartWrap {
+  margin-top: 30px;
+}
+
+.category-image img {
+  margin-top: 30px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.5);
+}
+
+.hidden {
+  display: none;
+}
+
+.olympia-banner {
+  width: 80%;
+  max-width: 400px;
+  margin: 10px auto;
+  display: block;
+  border-radius: 0px;
+  box-shadow: 0 0 0px #b30000;
+}
+
+
+/* ===== TEXTOS ===== */
+p, span, label {
+  text-shadow:
+    0 0 2px #ff0000,
+    0 0 5px #d4af37;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+  text-shadow:
+    0 0 5px #ff0000,
+    0 0 10px #d4af37;
+}
+
+.btn:hover {
+  box-shadow:
+    0 0 20px #ff0000,
+    0 0 30px #d4af37,
+    0 0 40px #ff0000;
+}
+
+/* ===== RESPOSTAS ===== */
+.answers label {
+  text-shadow:
+    0 0 3px #ff0000,
+    0 0 5px #d4af37;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  color: #fff;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #000000, #111111, #000000);
+  border-top: 2px solid #ff0000;
+  text-shadow:
+    0 0 5px #ff0000,
+    0 0 10px #ff0000;
+  box-shadow:
+    0 0 10px #ff0000,
+    0 0 20px #ff0000 inset;
+}
+
+.footer .olympia {
+  color: #ff0000;
+  font-weight: bold;
+  text-shadow:
+    0 0 10px #ff0000,
+    0 0 20px #ff0000,
+    0 0 30px #ff0000;
+}
+
+body {
+  background: linear-gradient(145deg, #3a3a3a, #1c1c1c, #4f4f4f);
+  background-size: 400% 400%;
+  animation: metalMove 10s ease infinite;
+  color: #fff;
+}
+
+@keyframes metalMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+

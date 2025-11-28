@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Mr. Olympia</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head> 
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1 class="brand">QUIZ CIÊNCIA DA COMPUTAÇÃO</h1>
+            <h4 class="width">Dependo de quantas vc acertar, sua categoria no olympia</h4>
+       <img src="logo.png" alt="Mr. Olympia Banner" class="olympia-banner">
+    </header>
+
+
+    <!-- Tela Inicial -->
+    <section class="card start" id="startCard">
+      <label for="username" class="label">DIGITE SEU NOME</label>
+      <input id="username" type="text" placeholder="Seu nome aqui..." />
+      <button id="startBtn" class="btn primary">COMEÇAR DESAFIO</button>
+      <p class="note">15 perguntas • Múltipla escolha • Avance só após responder</p>
+    </section>
+
+    <!-- Quiz -->
+    <section class="card quiz hidden" id="quizCard" aria-live="polite">
+      <div class="meta">
+        <span id="qIndex">1 / 15</span>
+        <span id="userLabel"></span>
+      </div>
+
+      <h2 id="questionText" class="question"></h2>
+
+      <div id="answers" class="answers"></div>
+
+      <div class="controls">
+        <button id="prevBtn" class="btn ghost" disabled>VOLTAR</button>
+        <button id="nextBtn" class="btn primary" disabled>PRÓXIMO</button>
+      </div>
+    </section>
+
+    <!-- Resultado -->
+    <section class="card result hidden" id="resultCard">
+      <h2>RESULTADO FINAL</h2>
+      <p id="summary" class="summary"></p>
+
+      <div class="chartWrap">
+        <canvas id="resultChart" width="320" height="320"></canvas>
+      </div>
+
+      <div id="categoryImage" class="category-image"></div>
+
+      <audio id="categorySound" controls class="sound-player hidden"></audio>
+
+      <div class="resultButtons">
+        <button id="restartBtn" class="btn ghost">REFAZER</button>
+      </div>
+      <p class="foot">Resultado associado ao nome: <strong id="finalName"></strong></p>
+    </section>
+
+<footer class="footer">
+  <p>Desenvolvido por <strong>Eduardo Initherio e João Ribeiro</strong> 💪 | Inspirado no <span class="olympia">Mr. Olympia</span></p>
+</footer>
+
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
